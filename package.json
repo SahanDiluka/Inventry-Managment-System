@@ -1,0 +1,34 @@
+{
+  "name": "InventryManagementSystem",
+  "version": "1.0.0",
+  "private": true,
+  "main": "main.js",
+  "author": "SDWickkramaarachchi",
+  "scripts": {
+    "build-react": "cd Frontend && npm run build",
+    "build": "npx electron-builder",
+    "start": "electron .",
+    "start-vite": "cd Frontend && npm run dev",
+    "start-node": "cd backend && npm start"
+  },
+  "devDependencies": {
+    "electron": "^38.1.2",
+    "electron-builder": "^26.0.12"
+  },
+  "build": {
+    "appId": "com.InventryManagementSystem.com",
+    "productName": "IMS",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "main.js",
+      "package.json",
+      "Frontend/build/**/*",
+      "Backend/**/**"
+    ],
+    "win": {
+      "target": "nsis"
+    }
+  }
+}
